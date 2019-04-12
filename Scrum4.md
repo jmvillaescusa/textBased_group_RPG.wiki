@@ -17,3 +17,5 @@ Aaron(Ace):
 Yesterday- fixing issues/bugs
 Today- npc, gameState, work with Jaimson to get the game working and testing out bugs
 Holding Back- nothing
+
+April 12/19
